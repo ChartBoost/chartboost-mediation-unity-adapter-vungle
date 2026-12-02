@@ -2,7 +2,7 @@
 <package>
   <metadata>
     <id>Chartboost.CSharp.Mediation.Unity.Adapter.Vungle</id>
-    <version>5.0.7</version>
+    <version>5.0.8</version>
     <title>Chartboost Mediation Adapter - Vungle</title>
     <description>The Chartboost Mediation Unity SDK Adapter for Vungle.</description>
     <authors>Chartboost</authors>
@@ -16,7 +16,7 @@
     <dependencies>
       <dependency id="Chartboost.CSharp.Mediation.Unity" version="5.0.0" />
       <dependency id="Chartboost.CSharp.Threading.Unity" version="1.0.1" />
-      <dependency id="Chartboost.CSharp.Utilities.Unity" version="1.0.1" />
+      <dependency id="Chartboost.CSharp.Utilities.Unity" version="2.0.0" />
       <dependency id="Chartboost.CSharp.Logging.Unity" version="1.0.0" />
     </dependencies>
   </metadata>

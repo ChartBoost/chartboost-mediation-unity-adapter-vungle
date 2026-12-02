@@ -29,6 +29,6 @@ namespace Chartboost.Mediation.Vungle.Default
 
         /// <inheritdoc/>
         public void SetCCPAStatusOverride(bool ccpaStatus)
-            => LogController.Log($"{nameof(SetGDPRStatusOverride)} does nothing on {nameof(VungleDefault)}", LogLevel.Info);
+            => LogController.Log($"{nameof(SetCCPAStatusOverride)} does nothing on {nameof(VungleDefault)}", LogLevel.Info);
     }
 }
